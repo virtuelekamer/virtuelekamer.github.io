@@ -2,6 +2,10 @@ This is a demonstration website for the ministry project of Epoch
 
 **VirtueleKamer** is a sophisticated simulation platform designed to facilitate and analyze complex policy discussions between multiple AI agents. By modeling various stakeholders (ministers, provinces, municipalities, and specialists), the system uses Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG) to simulate how different entities reach consensus on spatial planning, housing, and social policy.
 
+Read-only demonstration website [https://virtuelekamer.github.io](https://virtuelekamer.github.io)
+
+Live website [https://virtuelekamer.nl](https://virtuelekamer.nl)
+
 ## Key Technical Features
 
 * **Multi-Agent Orchestration**: Simulate dynamic discussions between a configurable set of stakeholder agents (e.g., *Ministerie van VRO*, *VNG*, *Provincie Utrecht*).
